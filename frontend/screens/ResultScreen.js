@@ -29,7 +29,7 @@ export default function ResultScreen({ route, navigation }) {
           type: "video/mp4",
         });
 
-        const response = await fetch("http://192.168.100.158:5000/upload-video", {
+        const response = await fetch("http://172.0.1.60:5000/upload-video", {
           method: "POST",
           body: formData,
           headers: { "Content-Type": "multipart/form-data" },
